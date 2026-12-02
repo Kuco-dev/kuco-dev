@@ -1,14 +1,14 @@
 <div align="center">
 
-# Kuco
+<img src="./assets/header.svg" width="100%" alt="Kuco — Systems & AI Infrastructure Developer. kTLS, zero-copy, SmartNIC/DPU, multi-GPU LLM serving and API gateways.">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&pause=1200\&color=58A6FF\&center=true\&vCenter=true\&width=900\&lines=Systems+%26+AI+Infrastructure+Developer;Linux+Networking+%7C+kTLS+%7C+Zero-copy;Local+LLM+%7C+GPU+Serving+%7C+API+Gateway;SmartNIC+%7C+DPU+%7C+High-performance+Networking)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=Systems+%26+AI+Infrastructure+Developer;Linux+Networking+%7C+kTLS+%7C+Zero-copy;Local+LLM+%7C+GPU+Serving+%7C+API+Gateway;SmartNIC+%7C+DPU+%7C+High-performance+Networking;Self-hosted+Platforms+%7C+Automation)](https://git.io/typing-svg)
 
 **Building reliable infrastructure, high-performance networks, and self-hosted AI systems.**
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## About Me
 
@@ -19,11 +19,18 @@ I am a systems and infrastructure developer focused on building and operating:
 * Linux networking and secure content-delivery systems
 * SmartNIC, DPU, kTLS, and zero-copy acceleration
 * Self-hosted collaboration and development platforms
-* Backend services and community-operated web platforms
+* Backend services, automation tools, and community-operated web platforms
 
 My current interests include **high-performance networking**, **GPU inference optimization**, **AI agent infrastructure**, and **reliable self-hosted systems**.
 
----
+## Now Building
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg">
+  <img src="./assets/now-light.svg" width="100%" alt="Current projects: lms-automation-platform v0.2.0 (active), youtube-account-migrator 1.0.0-rc.1 (release candidate), furriverse-pos v1.1.0 (released), kemonofantasy-ai-platform (pre-deployment validation), ai-status-monitor v1.0.1 (stable), and kTLS/DPU research at NCLab (exploring).">
+</picture>
+
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## Areas of Focus
 
@@ -34,31 +41,96 @@ My current interests include **high-performance networking**, **GPU inference op
 | **Linux Networking**     | kTLS, zero-copy, NGINX, OpenSSL, TLS offloading, performance analysis       |
 | **SmartNIC / DPU**       | NVIDIA ConnectX and BlueField platforms, DOCA, XLIO                         |
 | **Platform Engineering** | Ubuntu Server, Docker, Proxmox, GitLab, Mattermost, OpenProject             |
-| **Backend Development**  | Node.js, Express, EJS, REST APIs, authentication, automation                |
+| **Backend Development**  | TypeScript, Node.js, Fastify, NestJS, Express, EJS, REST APIs, automation   |
 | **Network Operations**   | Cloudflare, WireGuard, VLAN, reverse proxy, remote-access infrastructure    |
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## Selected Work
 
 ### Kemonofantasy AI Platform
 
-[GitHub Repository](https://github.com/Kuco-dev/kemonofantasy-ai-platform) · In development and validation
+`Private repository` · `In development and validation`
 
-Developing a wiki-based AI web service for questions about fictional worlds and characters, character interpretation, and creative conversations. The project connects the web UI, API, asynchronous workers, databases, retrieval and inference pipelines, and deployment environment.
+A wiki-based AI web service for questions about fictional worlds and characters, character interpretation, and creative conversations. It connects the web UI, API, asynchronous workers, databases, retrieval and inference pipelines, and the deployment environment.
 
-* Built a wiki ingestion pipeline that maps redirects to canonical document aliases and preserves character attributes, affiliations, and origins from infoboxes
-* Expanded retrieval candidates and added exact-title matching to a **Qwen-based retrieval and reranking pipeline**, including FP32 reranking on a GTX 1650
-* Added answer citations and source previews, with response policies that distinguish wiki-grounded facts from character speculation, fan fiction, and roleplay
-* Built a live generation-progress UI with expandable stage timings, immediate display of submitted questions, message editing, an auto-resizing input, suggested questions, and conversation-based titles
-* Blocked unavailable models in both the selection UI and API, and improved Markdown and citation rendering while retaining restrictions on external images and raw HTML
-* Built sidebar-based settings and user profiles with activity statistics, annual heatmaps, model preferences, and usage patterns; added quota balances, reset times, 7- and 30-day token usage, and completed-response counts by model
-* Added Gravatar and avatar uploads with browser-based pan, zoom, and crop controls, plus server-side file validation, orientation correction, resizing, and WebP conversion using **Sharp**
-* Worked on wiki-linked account eligibility checks, sessions, and TOTP security; added configurable role badges, audit logs, a local test-account CLI with explicit eligibility exceptions, and database schema migrations
-* Managed web, API, worker, and shared packages in a **pnpm and Turborepo monorepo**, with Docker Compose builds, deployments, and database migrations
-* Ran Vitest tests, type checks, and linting, and used Playwright to check desktop and mobile layouts, image cropping, and CSP behavior; browser checks that use API mocks are not full end-to-end validation of live account integration
+* Wiki ingestion that maps redirects to canonical document aliases and keeps character attributes, affiliations, and origins from infoboxes
+* **Qwen-based retrieval and reranking** with expanded candidates and exact-title matching, including FP32 reranking on a GTX 1650, plus a bounded external-search agent with admin controls
+* Answer citations and source previews, with response policies that separate wiki-grounded facts from character speculation, fan fiction, and roleplay
+
+<details>
+<summary><b>More details</b></summary>
+
+<br>
+
+* Live generation-progress UI with expandable stage timings, immediate display of submitted questions, message editing, an auto-resizing input, suggested questions, and conversation-based titles
+* Unavailable models blocked in both the selection UI and the API; Markdown and citation rendering improved while external images and raw HTML stay restricted
+* Sidebar settings and user profiles with activity statistics, annual heatmaps, model preferences, and usage patterns; quota balances, reset times, 7- and 30-day token usage, and completed-response counts by model
+* Gravatar and avatar uploads with in-browser pan, zoom, and crop, plus server-side file validation, orientation correction, resizing, and WebP conversion using **Sharp**
+* Wiki-linked account eligibility checks, sessions, and TOTP security; configurable role badges, audit logs, a local test-account CLI with explicit eligibility exceptions, and database schema migrations
+* Web, API, worker, and shared packages in a **pnpm and Turborepo monorepo**, with Docker Compose builds, deployments, and database migrations
+* Vitest tests, type checks, and linting; Playwright checks for desktop and mobile layouts, image cropping, and CSP behavior
+
+</details>
 
 Stack: **TypeScript · Python**, Next.js · React, Fastify, PostgreSQL · Prisma · Redis, Qwen · Qdrant, Sharp, pnpm · Turborepo, Vitest · Playwright · ESLint, Docker Compose · GitHub
+
+### LMS Automation & Monitoring Platform
+
+`Private repository` · `v0.2.0` · `Active development`
+
+A multi-user web platform for Hoseo University's LMS. It plays published lectures at normal speed in isolated browser sessions that each user signs in to, then verifies the result against the LMS's official progress and completion status. Built as an approved alternative final assignment, with permission from the professor and the university.
+
+* Isolated Chrome sessions managed by a supervisor, with a noVNC remote viewer and a BullMQ job queue
+* Email sign-up with school-address verification and MFA for administrators; Google SSO implemented, awaiting live OAuth verification
+* User and admin dashboards, monitoring with alert mail, encrypted backups, and data retention
+* Latest work: assignment detection and per-user submission status
+* CI, Docker images, Compose, and Nginx; GHCR-based CD with approval-gated deployment and rollback
+
+Stack: **TypeScript**, NestJS · Fastify, React · Vite, PostgreSQL · Drizzle, Redis · BullMQ, Selenium, Docker · GitHub Actions · Cloudflare Tunnel
+
+### Desktop and Event Tools
+
+<details>
+<summary><b>YouTube Account Migrator</b> · <code>1.0.0-rc.1</code> · Windows desktop app (Electron)</summary>
+
+<br>
+
+* Moves liked videos, user-created playlists, and channel subscriptions from one YouTube account to another, entirely on the local machine
+* Reads the source account with read-only scope, backs it up first (JSON + CSV with SHA-256 checksums), and shows a dry-run preview before writing
+* Resumes from checkpoints, waits out the daily API quota, and produces a verification report (JSON, CSV, HTML) after migration
+* Release candidate: automated tests run against a fake YouTube server; it has not yet been run against real accounts
+
+Stack: TypeScript, Electron · React · Vite, Google APIs, Vitest · Playwright
+
+</details>
+
+<details>
+<summary><b>Furriverse POS</b> · <code>v1.1.0</code> · Offline point-of-sale for event booths</summary>
+
+<br>
+
+* One local server on a laptop, connecting a seller POS (laptop or phone) and a read-only customer display (tablet), with no internet needed after installation
+* Cash with change calculation, and bank transfers through **dynamic Toss transfer QR codes** with the amount pre-filled
+* Post-sale edits, partial and full refunds, change history, per-product and per-option statistics, and PNG, Excel, and CSV export
+* Automatic backups, JSON backup and restore, data-integrity checks, and seller PIN authentication
+
+Stack: TypeScript, Fastify · WebSocket, React · Vite, Sharp, ExcelJS, Vitest · Playwright
+
+</details>
+
+<details>
+<summary><b>AI Status Monitor</b> · <code>v1.0.1</code> · Discord bot for official AI service status</summary>
+
+<br>
+
+* Polls official OpenAI, Claude, and Google (Gemini) status sources and posts incidents, degradations, maintenance, and recoveries to Discord
+* Persistent de-duplication in SQLite, so restarts never resend the same update; each server receives its own deliveries
+* Sends the original text first, then edits the same message with an optional translation; attaches a PNG status card rendered from SVG with Sharp
+
+Stack: TypeScript, discord.js, SQLite, Sharp, Docker
+
+</details>
 
 ### Secure Content Delivery Optimization
 
@@ -67,8 +139,14 @@ Stack: **TypeScript · Python**, Next.js · React, Fastify, PostgreSQL · Prisma
 * Built performance-testing environments with **NGINX, OpenSSL, ConnectX, and BlueField**
 * Analyzed throughput, latency, CPU utilization, and TLS-offload counters
 * Worked with high-speed Ethernet environments up to **100 GbE**
+* Measurement servers and scripts: [`nclab_xlio`](https://github.com/Kuco-dev/nclab_xlio)
 
-### Local LLM and GPU Infrastructure
+### Infrastructure and Operations
+
+<details>
+<summary><b>Local LLM and GPU Infrastructure</b></summary>
+
+<br>
 
 * Deployed and operated models using **SGLang, vLLM, Ollama, and Open WebUI**
 * Built multi-GPU inference environments with tensor parallelism
@@ -76,18 +154,25 @@ Stack: **TypeScript · Python**, Next.js · React, Fastify, PostgreSQL · Prisma
 * Integrated local models with development tools and AI coding agents
 * Operated OpenAI- and Anthropic-compatible API endpoints
 
-### AI Gateway and Agent Systems
+</details>
 
-* Built and maintained AI gateway environments using tools such as:
+<details>
+<summary><b>AI Gateway and Agent Systems</b></summary>
 
-  * LiteLLM Proxy
-  * CLIProxyAPI
-  * One API
-  * Anthropic-compatible proxies
+<br>
+
+* Built and maintained AI gateway environments using LiteLLM Proxy, CLIProxyAPI, One API, and Anthropic-compatible proxies
+* Wrote two CLIProxyAPI plugins in Go: [usage statistics and cost](https://github.com/Kuco-dev/cpa-plugin-usage-statistics) and [per-key model access and token quotas](https://github.com/Kuco-dev/cpa-plugin-api-key-policy)
+* Built [`tossinvest-api-mcp`](https://github.com/Kuco-dev/tossinvest-api-mcp), an MCP server whose tools are generated from an official OpenAPI spec
 * Integrated AI models with VS Code, Claude Code, Copilot agents, and automation systems
 * Investigated authentication, rate limiting, model routing, and reasoning controls
 
-### Self-hosted Platform Engineering
+</details>
+
+<details>
+<summary><b>Self-hosted Platform Engineering</b></summary>
+
+<br>
 
 * Deployed and operated services on **Ubuntu Server and Proxmox**
 * Managed containerized services with Docker and systemd
@@ -95,72 +180,63 @@ Stack: **TypeScript · Python**, Next.js · React, Fastify, PostgreSQL · Prisma
 * Built remote-access environments using Cloudflare and WireGuard
 * Diagnosed DNS, TLS, SMTP, routing, VLAN, and reverse-proxy issues
 
-### Web and Community Services
+</details>
 
-* Developed Node.js and Express-based web services
+<details>
+<summary><b>Web and Community Services</b></summary>
+
+<br>
+
+* Developed Node.js and Express-based web services and Discord bots
 * Built server-rendered applications with EJS, JavaScript, and CSS
-* Operated community platforms backed by MongoDB, Redis, and Meilisearch
+* Operated community platforms backed by MongoDB, Redis, and Meilisearch, and a Discord bot backed by MariaDB
 * Implemented authentication, search, backups, monitoring, and service migration
 * Maintained long-running community-operated infrastructure
 
----
+</details>
 
-## Languages and Development
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-</p>
-
-## Infrastructure and Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox">
-  <img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white" alt="NGINX">
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab">
-  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA">
-</p>
-
-## Databases and Search
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/Meilisearch-FF5CAA?style=flat-square&logo=meilisearch&logoColor=white" alt="Meilisearch">
-</p>
-
-## AI and GPU Stack
-
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/vLLM-GPU%20Inference-4B8BBE?style=flat-square" alt="vLLM">
-  <img src="https://img.shields.io/badge/SGLang-LLM%20Serving-7C3AED?style=flat-square" alt="SGLang">
-  <img src="https://img.shields.io/badge/Local%20LLM-Self--Hosted-2EA44F?style=flat-square" alt="Local LLM">
-  <img src="https://img.shields.io/badge/SmartNIC%20%2F%20DPU-Network%20Acceleration-76B900?style=flat-square" alt="SmartNIC and DPU">
-</p>
-
----
-
-## Tokscale
+## Open Source
 
 <div align="center">
 
-[![Tokscale Stats](https://tokscale.ai/api/embed/Kuco-dev/svg?view=3d\&sort=cost)](https://tokscale.ai/u/Kuco-dev)
+<a href="https://github.com/Kuco-dev/tossinvest-api-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/tossinvest-api-mcp-dark.svg"><img src="./assets/cards/tossinvest-api-mcp-light.svg" width="49%" alt="tossinvest-api-mcp: local MCP server for the Toss Securities Open API (TypeScript)"></picture></a> <a href="https://github.com/Kuco-dev/cpa-plugin-usage-statistics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cpa-plugin-usage-statistics-dark.svg"><img src="./assets/cards/cpa-plugin-usage-statistics-light.svg" width="49%" alt="cpa-plugin-usage-statistics: CLIProxyAPI token usage and cost plugin (Go)"></picture></a>
+<a href="https://github.com/Kuco-dev/cpa-plugin-api-key-policy"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cpa-plugin-api-key-policy-dark.svg"><img src="./assets/cards/cpa-plugin-api-key-policy-light.svg" width="49%" alt="cpa-plugin-api-key-policy: CLIProxyAPI per-key model access and quota plugin (Go)"></picture></a> <a href="https://github.com/Kuco-dev/supply-chain-db"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/supply-chain-db-dark.svg"><img src="./assets/cards/supply-chain-db-light.svg" width="49%" alt="supply-chain-db: PyPI, npm and Maven metadata collector (TypeScript, work in progress)"></picture></a>
+<a href="https://github.com/Kuco-dev/nclab_xlio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/nclab_xlio-dark.svg"><img src="./assets/cards/nclab_xlio-light.svg" width="49%" alt="nclab_xlio: XLIO and kTLS measurement servers (C)"></picture></a> <a href="https://github.com/Kuco-dev/discord-korweather-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/discord-korweather-bot-dark.svg"><img src="./assets/cards/discord-korweather-bot-light.svg" width="49%" alt="discord-korweather-bot: Korean weather Discord bot (JavaScript)"></picture></a>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## Tech Stack
+
+| Area | Stack |
+| :-- | :-- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,go,kotlin,c,bash,html,css&perline=9" height="40" alt="TypeScript, JavaScript, Python, Go, Kotlin, C, Bash, HTML, CSS"> |
+| **Backend & Web** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,nextjs,react,vite,electron&perline=7" height="40" alt="Node.js, NestJS, Express, Next.js, React, Vite, Electron"><br><img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify"> |
+| **Infrastructure** | <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,cloudflare,gitlab,githubactions&perline=7" height="40" alt="Linux, Ubuntu, Docker, NGINX, Cloudflare, GitLab, GitHub Actions"><br><img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox"> <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white" alt="WireGuard"> |
+| **Data & Search** | <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,sqlite,prisma&perline=7" height="40" alt="PostgreSQL, Redis, MongoDB, SQLite, Prisma"><br><img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"> <img src="https://img.shields.io/badge/Meilisearch-FF5CAA?style=flat-square&logo=meilisearch&logoColor=white" alt="Meilisearch"> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant"> |
+| **AI & GPU** | <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="PyTorch"><br><img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA"> <img src="https://img.shields.io/badge/vLLM-GPU%20Inference-4B8BBE?style=flat-square" alt="vLLM"> <img src="https://img.shields.io/badge/SGLang-LLM%20Serving-7C3AED?style=flat-square" alt="SGLang"> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"> |
+| **Networking** | <img src="https://img.shields.io/badge/OpenSSL-721412?style=flat-square&logo=openssl&logoColor=white" alt="OpenSSL"> <img src="https://img.shields.io/badge/kTLS-Kernel%20TLS-58A6FF?style=flat-square" alt="kTLS"> <img src="https://img.shields.io/badge/SmartNIC%20%2F%20DPU-ConnectX%20%C2%B7%20BlueField-76B900?style=flat-square" alt="SmartNIC and DPU: ConnectX, BlueField"> <img src="https://img.shields.io/badge/DOCA%20%C2%B7%20XLIO-Acceleration-76B900?style=flat-square" alt="DOCA and XLIO"> |
+| **Testing** | <img src="https://skillicons.dev/icons?i=vitest,selenium" height="40" alt="Vitest, Selenium"><br><img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright"> |
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuco-dev/kuco-dev/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Kuco-dev/kuco-dev/output/snake-light.svg" width="100%" alt="A snake eating the contribution graph of @Kuco-dev">
+</picture>
+
+[![Tokscale Stats](https://tokscale.ai/api/embed/Kuco-dev/svg?view=3d&sort=cost)](https://tokscale.ai/u/Kuco-dev)
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## Currently Exploring
 
@@ -169,7 +245,7 @@ Local LLM Infrastructure
 ├── Multi-GPU inference
 ├── Reasoning model integration
 ├── OpenAI / Anthropic compatible gateways
-├── AI coding agents
+├── AI coding agents and MCP servers
 └── Usage and cost observability
 
 High-performance Networking
@@ -188,10 +264,4 @@ Platform Engineering
 └── Reliable backup and recovery
 ```
 
----
-
-<div align="center">
-
-### Build. Measure. Optimize. Repeat.
-
-</div>
+<img src="./assets/footer.svg" width="100%" alt="Build. Measure. Optimize. Repeat.">

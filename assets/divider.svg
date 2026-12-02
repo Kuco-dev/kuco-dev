@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="divider" fill="none">
+<title>divider</title>
+<defs>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".3" stop-color="#58a6ff" stop-opacity=".7"/>
+    <stop offset=".7" stop-color="#a371f7" stop-opacity=".7"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="comet" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#79c0ff" stop-opacity="0"/><stop offset=".8" stop-color="#79c0ff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+</defs>
+<style>
+  .comet { animation: run 5.5s cubic-bezier(.5,0,.5,1) infinite; }
+  .gem { transform-box: fill-box; transform-origin: center; animation: spin 5.5s ease-in-out infinite; }
+  @keyframes run { 0% { transform: translateX(-260px); } 100% { transform: translateX(1260px); } }
+  @keyframes spin { 0%, 40% { transform: rotate(45deg) scale(1); } 50% { transform: rotate(225deg) scale(1.35); } 60%, 100% { transform: rotate(405deg) scale(1); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0" y="13" width="1200" height="2" rx="1" fill="url(#line)"/>
+<rect class="comet" x="0" y="12" width="200" height="4" rx="2" fill="url(#comet)"/>
+<rect class="gem" x="594.0" y="8" width="12" height="12" rx="2" fill="url(#gem)" transform="rotate(45 600.0 14)"/>
+</svg>

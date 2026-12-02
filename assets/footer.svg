@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Build. Measure. Optimize. Repeat." fill="none">
+<title>Build. Measure. Optimize. Repeat.</title>
+<style>
+  .w { animation: flow 9s linear infinite; }
+  .w2 { animation-duration: 13s; animation-direction: reverse; }
+  .w3 { animation-duration: 6.5s; }
+  .motto { font: 800 21px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 4px; fill: #ffffff; }
+  @keyframes flow { to { transform: translateX(-400px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<path class="w w2" d="M0 70 Q100.0 48 200.0 70 T400 70 T600 70 T800 70 T1000 70 T1200 70 T1400 70 T1600 70 T1800 70 T2000 70 T2200 70 T2400 70 L2400 170 L0 170Z" fill="#39d0d8" fill-opacity=".5"/>
+<path class="w" d="M0 84 Q100.0 58 200.0 84 T400 84 T600 84 T800 84 T1000 84 T1200 84 T1400 84 T1600 84 T1800 84 T2000 84 T2200 84 T2400 84 L2400 170 L0 170Z" fill="#a371f7" fill-opacity=".75"/>
+<path class="w w3" d="M0 100 Q100.0 82 200.0 100 T400 100 T600 100 T800 100 T1000 100 T1200 100 T1400 100 T1600 100 T1800 100 T2000 100 T2200 100 T2400 100 L2400 170 L0 170Z" fill="#1f6feb"/>
+<text x="600.0" y="142" text-anchor="middle" class="motto">BUILD · MEASURE · OPTIMIZE · REPEAT</text>
+</svg>
